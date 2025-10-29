@@ -75,7 +75,7 @@ export default function New({ auth }) {
                         <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
                             <Form.Label>Date To</Form.Label>
                             <Autocomplete
-                                apiKey="AIzaSyA3EvBRItOyjtnDloFhOxPUAHYpqqO_8NE"
+                                apiKey=""
                                 onPlaceSelected={(place) => {
                                     console.log(place);
                                 }}
